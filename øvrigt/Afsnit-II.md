@@ -1,0 +1,1 @@
+## Afsnit II · Behandlingsregler

@@ -1,0 +1,3 @@
+## § 14.
+
+Oplysninger, der er omfattet af denne lov, kan overføres til opbevaring i arkiv efter reglerne i arkivlovgivningen.

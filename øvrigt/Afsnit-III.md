@@ -1,0 +1,1 @@
+## Afsnit III · Registreredes rettigheder
