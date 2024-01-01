@@ -1,6 +1,5 @@
 # Indhold
 
-- [MARGRETHE R.](øvrigt/underskrifter.md)
 - [indledning](øvrigt/indledning.md)
 - [Afsnit I · Indledende bestemmelser](øvrigt/Afsnit-I.md)
 - [Kapitel 1 · Lovens materielle anvendelsesområde](øvrigt/Kapitel-1.md)
@@ -70,5 +69,6 @@
 - [§ 46.](paragraf-046.md)
 - [§ 47.](paragraf-047.md)
 - [§ 48.](paragraf-048.md)
-- [Under Vor Kongelige Hånd og Segl](øvrigt/slutformel.md)
+- [ikrafttrædelse 1783 af 28. december 2023](øvrigt/ikrafttrædelse-1783-af-28.-december-2023.md)
+- [ikrafttrædelse 1784 af 28. december 2023](øvrigt/ikrafttrædelse-1784-af-28.-december-2023.md)
 - [Bilag 1 · EUROPA-PARLAMENTETS OG RÅDETS FORORDNING (EU) 2016/679 af 27. april 2016](øvrigt/Bilag-1.md)

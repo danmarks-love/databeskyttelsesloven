@@ -16,7 +16,7 @@ Medmindre højere straf er forskyldt efter den øvrige lovgivning, straffes med 
 
 Stk. 2. På samme måde straffes den, der
 
-1) overtræder § 5, stk. 1 og 2, § 6, § 7, stk. 1-4, § 8, § 9, stk. 1 og 2, § 10, stk. 1-4, §§ 11 og 12, § 13, stk. 1-7, § 20, § 21 eller § 26, stk. 1 og 5,
+1) overtræder § 5, stk. 1 og 2, § 6, § 7, stk. 1-4, § 8, § 9, stk. 1 og 2, § 10, stk. 1-4, §§ 11 og 12, § 13, § 20, § 21 eller § 26, stk. 1 og 5,
 
 2) overtræder databeskyttelsesforordningens artikel 10, medmindre forholdet er omfattet af § 8,
 
